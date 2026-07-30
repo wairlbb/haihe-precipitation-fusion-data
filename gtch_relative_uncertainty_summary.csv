@@ -1,0 +1,6 @@
+candidate_set,n_candidates,mean_minimum_relative_uncertainty_mm,sd_mm,candidate,minimum_uncertainty_cell_share_percent
+five_original_products,5,1.655,0.387,not_applicable,not_applicable
+expanded_set_with_ENS_Reg_and_ENS_RegCla,7,0.583,0.212,ENS_Reg,36.66
+expanded_set_with_ENS_Reg_and_ENS_RegCla,7,0.583,0.212,ENS_RegCla,62.93
+expanded_set_with_ENS_Reg_and_ENS_RegCla,7,0.583,0.212,MSWEP,0.12
+expanded_set_with_ENS_Reg_and_ENS_RegCla,7,0.583,0.212,GSMaP-Gauge,0.04

@@ -1,0 +1,9 @@
+comparator,grouping,metric,effect_DCPW_minus_comparator,ci_lower,ci_upper,n_groups
+without_MaxPrec,station,CSI,0.0206,0.0192,0.022,272
+without_MaxPrec,station,HSS,0.0231,0.0217,0.0246,272
+without_MaxPrec,year,CSI,0.0206,0.017,0.0243,5
+without_MaxPrec,year,HSS,0.0231,0.0213,0.0255,5
+without_ENS_Reg,station,CSI,0.0186,0.017,0.0202,272
+without_ENS_Reg,station,HSS,0.0208,0.0192,0.0225,272
+without_ENS_Reg,year,CSI,0.0186,0.0156,0.0214,5
+without_ENS_Reg,year,HSS,0.0208,0.0194,0.0227,5
