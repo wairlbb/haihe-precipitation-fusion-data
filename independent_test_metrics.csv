@@ -1,5 +1,6 @@
 configuration,MAE_mm_per_day,RMSE_mm_per_day,R_squared,KGE,CSI_0.1mm,HSS_0.1mm
 DCPW_main_model,1.067,4.736,0.676,0.746,0.653,0.72
+ENS_Reg,1.117,,,0.736,,
 EWA,1.257,4.893,0.654,,,
 IEW,1.217,4.812,0.665,,,
 NVW,1.247,5.03,0.635,,,
